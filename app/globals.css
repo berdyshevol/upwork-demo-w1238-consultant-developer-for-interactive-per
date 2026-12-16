@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body { @apply bg-trail-50 text-ink antialiased; }
+}
+@layer components {
+  .input { @apply w-full rounded-md border border-stone-300 bg-white px-3 py-2 text-sm text-ink focus:border-trail-500 focus:outline-none focus:ring-2 focus:ring-trail-100; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-md px-4 py-2 text-sm font-medium transition disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-trail-600 text-white hover:bg-trail-700; }
+  .btn-ghost { @apply btn border border-stone-300 bg-white text-ink hover:bg-stone-50; }
+  .eyebrow { @apply text-xs font-semibold uppercase tracking-wider text-trail-600; }
+}

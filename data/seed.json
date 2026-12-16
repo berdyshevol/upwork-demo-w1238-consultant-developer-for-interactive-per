@@ -1,0 +1,83 @@
+{
+  "maps": [
+    { "id": "life-vision", "name": "Life Vision", "group": "foundational", "status": "phase2",
+      "summary": "Picture the life you want at 30, 40 and beyond, in your own words.",
+      "appreciation": "Money is a tool. Without a destination, every dollar just drifts." },
+    { "id": "values", "name": "Values & Priorities", "group": "foundational", "status": "phase2",
+      "summary": "Rank what matters most so spending decisions get easier.",
+      "appreciation": "When spending matches your values, saving stops feeling like sacrifice." },
+    { "id": "habits", "name": "Habits & Mindset", "group": "foundational", "status": "phase2",
+      "summary": "Spot the money habits you picked up growing up and choose which to keep.",
+      "appreciation": "Most financial outcomes come from small repeated choices, not big moves." },
+    { "id": "earning", "name": "Career & Earning Power", "group": "foundational", "status": "phase2",
+      "summary": "Map the skills and steps that raise what you earn over a decade.",
+      "appreciation": "Your earning power is your largest asset in your twenties." },
+    { "id": "cash-flow", "name": "Cash Flow Allocation", "group": "financial", "status": "live",
+      "summary": "Decide where each paycheck goes: taxes and benefits, savings, spending.",
+      "appreciation": "Cash flow is where every other plan starts. If you don't direct it, it directs you." },
+    { "id": "debt", "name": "Debt Management", "group": "financial", "status": "phase2",
+      "summary": "List every balance and rate, then pick a payoff order you can stick to.",
+      "appreciation": "Interest you pay is income you never get to keep." },
+    { "id": "balance-sheet", "name": "Balance Sheet", "group": "financial", "status": "phase2",
+      "summary": "Add up what you own and what you owe to see your net worth today.",
+      "appreciation": "You can't measure progress on a journey without knowing your starting point." },
+    { "id": "protection", "name": "Insurance & Protection", "group": "financial", "status": "phase2",
+      "summary": "Take inventory of the coverage that keeps one bad day from undoing years of work.",
+      "appreciation": "Protection is what lets you take smart risks everywhere else." }
+  ],
+  "lessons": [
+    { "mapId": "cash-flow", "title": "Every dollar gets a job",
+      "body": "Cash flow allocation means deciding, before the month starts, where your take-home pay goes. Money without a job tends to disappear into small purchases you won't remember." },
+    { "mapId": "cash-flow", "title": "The three buckets",
+      "body": "Think in three buckets: Taxes & Benefits (what's withheld or owed), Savings (paying your future self), and Spending (rent, food, fun). Your plan is simply the split between them." },
+    { "mapId": "cash-flow", "title": "Pay yourself first",
+      "body": "Savings works best when it leaves your account on payday, automatically. A common guideline is 20% of income. If that's out of reach, start at 5% and raise it 1% every few months." },
+    { "mapId": "cash-flow", "title": "Review weekly, adjust monthly",
+      "body": "A 15-minute weekly look at spending catches drift early. Once a month, compare what happened with your plan and move dollars between buckets on purpose." }
+  ],
+  "assessmentQuestions": [
+    { "id": "q1", "text": "Do you know your exact monthly take-home pay?",
+      "options": [ { "label": "No idea", "points": 0 }, { "label": "Roughly", "points": 5 }, { "label": "Within $100", "points": 10 }, { "label": "To the dollar", "points": 15 }, { "label": "To the dollar, and I track changes", "points": 20 } ] },
+    { "id": "q2", "text": "How much of each paycheck goes to savings?",
+      "options": [ { "label": "Nothing", "points": 0 }, { "label": "Whatever is left, sometimes", "points": 5 }, { "label": "1–9%", "points": 10 }, { "label": "10–19%", "points": 15 }, { "label": "20% or more", "points": 20 } ] },
+    { "id": "q3", "text": "How often do you look at where your money went?",
+      "options": [ { "label": "Never", "points": 0 }, { "label": "When something goes wrong", "points": 5 }, { "label": "Monthly", "points": 10 }, { "label": "Every two weeks", "points": 15 }, { "label": "Weekly", "points": 20 } ] },
+    { "id": "q4", "text": "If you had a $1,000 surprise bill tomorrow, how would you pay it?",
+      "options": [ { "label": "I couldn't", "points": 0 }, { "label": "Credit card, carried a balance", "points": 5 }, { "label": "Borrow from family", "points": 10 }, { "label": "Partly from savings", "points": 15 }, { "label": "Fully from an emergency fund", "points": 20 } ] },
+    { "id": "q5", "text": "Do you have a written spending plan for this month?",
+      "options": [ { "label": "No", "points": 0 }, { "label": "In my head", "points": 5 }, { "label": "Rough notes", "points": 10 }, { "label": "Yes, mostly followed", "points": 15 }, { "label": "Yes, and I check it weekly", "points": 20 } ] }
+  ],
+  "jobTemplates": [
+    { "id": "auto-transfer", "mapId": "cash-flow", "title": "Set up automatic transfer",
+      "defaultPlan": {
+        "steps": ["Pick a savings amount you can keep up for 3 months", "Find your payday dates in your pay stub", "Open your bank app and schedule a recurring transfer for payday", "Name the savings account after your goal", "Check after the first payday that it went through"],
+        "minutes": 30,
+        "resources": ["Your bank's mobile app", "Most recent pay stub", "Your Cash Flow MAP numbers"],
+        "help": ["Ask your bank how to set up recurring transfers", "Optional: ask HR about splitting direct deposit"] } },
+    { "id": "weekly-review", "mapId": "cash-flow", "title": "Weekly spending review",
+      "defaultPlan": {
+        "steps": ["Block 15 minutes on the same day each week", "Open last week's card and bank transactions", "Tag each purchase: need, want, or surprise", "Compare the total with your Spending bucket", "Write one change to try next week"],
+        "minutes": 15,
+        "resources": ["Bank and card transaction lists", "A notes app or the Weekly Plan page"],
+        "help": ["An accountability partner to text your one change to"] } },
+    { "id": "track-expenses", "mapId": "cash-flow", "title": "Track every expense for 7 days",
+      "defaultPlan": {
+        "steps": ["Choose where you'll log: notes app or paper", "Log every purchase the moment you make it", "Include cash and small card taps", "On day 7, total by category", "Move the totals into the Cash Flow calculator"],
+        "minutes": 10,
+        "resources": ["Phone notes app", "Receipts"],
+        "help": ["None needed — just consistency"] } },
+    { "id": "open-hysa", "mapId": "cash-flow", "title": "Open a high-yield savings account",
+      "defaultPlan": {
+        "steps": ["Compare three FDIC-insured high-yield accounts", "Check minimum balance and fees", "Open the account online", "Link it to your checking account", "Point your automatic transfer at it"],
+        "minutes": 45,
+        "resources": ["Bank comparison sites", "Photo ID", "Checking account and routing numbers"],
+        "help": ["A trusted adult or mentor to sanity-check your choice"] } },
+    { "id": "trim-subscriptions", "mapId": "cash-flow", "title": "Trim recurring subscriptions",
+      "defaultPlan": {
+        "steps": ["List every recurring charge from the last 2 statements", "Mark each one keep, downgrade or cancel", "Cancel at least one", "Move the saved amount into your Savings bucket"],
+        "minutes": 40,
+        "resources": ["Last two card statements", "App store subscription settings"],
+        "help": ["None needed"] } }
+  ],
+  "guideline": { "taxesBenefits": 25, "savings": 20, "spending": 55 }
+}
